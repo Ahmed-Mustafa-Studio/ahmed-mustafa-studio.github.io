@@ -529,7 +529,7 @@ PROJECTS.forEach(function(p,i){
  card.className="card reveal in"+(p.wide?" wide":"")+(p.tall?" tall":"");
  card.setAttribute("data-cat",p.c);card.setAttribute("tabindex","0");card.setAttribute("role","button");
  card.setAttribute("aria-label",(LANG==="ar"?"افتح مشروع ":"Open project ")+t);
- card.innerHTML='<img loading="lazy" src=IMG[p.imgs[0]] alt="'+t+' — '+cl+'"><div class="veil"></div>'+
+ card.innerHTML='<img loading="lazy" src="'+IMG[p.imgs[0]]+'" alt="'+t+' — '+cl+'"><div class="veil"></div>'+
   (p.imgs.length>1?'<span class="count">▣ +'+(p.imgs.length-1)+'</span>':"")+
   '<span class="open">'+(LANG==="ar"?"↖":"↗")+'</span>'+
   '<div class="meta"><div class="cat">'+cl+'</div><h3>'+t+'</h3></div>';
