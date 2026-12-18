@@ -873,6 +873,23 @@ footer{border-top:1px solid rgba(198,161,91,.25)}
 .hero{background:radial-gradient(1000px 600px at 85% 8%,rgba(198,161,91,.20),transparent 60%),radial-gradient(760px 520px at 6% 92%,rgba(198,161,91,.10),transparent 62%),linear-gradient(180deg,#1a1714,#141210 62%,#100e0c)}
 .hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;background:repeating-linear-gradient(90deg,rgba(198,161,91,.05) 0 1px,transparent 1px 120px),repeating-linear-gradient(0deg,rgba(198,161,91,.035) 0 1px,transparent 1px 120px);-webkit-mask-image:linear-gradient(180deg,#000,transparent 88%);mask-image:linear-gradient(180deg,#000,transparent 88%)}
 section[id]{scroll-margin-top:104px}
+
+/* Packages layout restored: 3 columns with proper card spacing */
+.pkgGrid{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;align-items:stretch}
+.pkg{padding:2rem 1.7rem;display:flex;flex-direction:column;gap:1rem;transition:transform .3s,border-color .3s,box-shadow .3s}
+.pkg .ptag{font-weight:800;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase}
+.pkg h3{line-height:1.15;margin:0}
+.pkg .price{font-size:1.55rem;font-weight:800;color:var(--ink,#f5efe3);line-height:1.25}
+.pkg .price small{display:block;font-size:.82rem;font-weight:600;color:var(--muted,#b8ab96);margin-top:.3rem}
+.pkg ul{list-style:none;padding:0;margin:0;color:var(--muted,#b8ab96);line-height:2;font-size:.98rem;flex:1}
+.pkg ul li{padding-inline-start:1.35rem;position:relative}
+.pkg ul li::before{content:"✦";position:absolute;inset-inline-start:0;color:var(--gold,#c6a15b)}
+.pkg .quote{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;font-weight:800;padding:.95rem 1.2rem;min-height:52px;border-radius:999px;text-decoration:none;text-align:center;margin-top:.4rem}
+.pkgNote{margin-top:1.6rem;color:var(--muted,#b8ab96);line-height:1.85;max-width:56rem}
+.pkgNote b{color:var(--ink,#f5efe3)}
+.pkgLinks{margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.pkgLinks a{padding:.8rem 1.3rem;border-radius:999px;text-decoration:none}
+@media(max-width:1020px){.pkgGrid{grid-template-columns:1fr;max-width:34rem}}
 </style>
 </body>
 </html>
