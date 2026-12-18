@@ -11,12 +11,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0707;--bg2:#101013;--panel:#151518;--ink:#f5f2ec;--muted:#a8a29a;--orange:#ee2a1e;--amber:#ff8a5c;--line:rgba(245,242,236,.13);--display:'Montserrat','Segoe UI',Helvetica,Arial,sans-serif;--sans:'Montserrat','Segoe UI',Helvetica,Arial,sans-serif;--arabic:'GE SS Arabic','IBM Plex Sans Arabic',Tahoma,Arial,sans-serif}
+:root{--bg:#141210;--bg2:#1a1714;--panel:#1e1a16;--ink:#f3ead9;--muted:#b3a892;--orange:#c6a15b;--amber:#e3c98f;--line:rgba(198,161,91,.22);--display:'Montserrat','Segoe UI',Helvetica,Arial,sans-serif;--sans:'Montserrat','Segoe UI',Helvetica,Arial,sans-serif;--arabic:'GE SS Arabic','IBM Plex Sans Arabic',Tahoma,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 ::selection{background:var(--orange);color:#fff}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0707}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#ff3b2a,#c40f14);border-radius:99px}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0707}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#d9b978,#9a7a3f);border-radius:99px}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;min-height:2.25rem;color:inherit;background:none;border:none}
 #progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--orange);z-index:210}
@@ -26,7 +26,7 @@ button{font-family:inherit;cursor:pointer;min-height:2.25rem;color:inherit;backg
 #loader .lname{font-family:var(--display);font-size:clamp(2.6rem,10vw,5.5rem);line-height:1;text-transform:uppercase;letter-spacing:.02em}
 #loader .lname em{font-style:normal;color:var(--orange)}
 #loader .lsub{letter-spacing:.42em;font-size:.7rem;color:var(--muted);font-weight:700}
-#loader .lbar{width:min(340px,72vw);height:3px;background:rgba(245,242,236,.15);overflow:hidden}
+#loader .lbar{width:min(340px,72vw);height:3px;background:rgba(243,234,217,.15);overflow:hidden}
 #loader .lbar i{display:block;height:100%;width:0;background:var(--orange);transition:width .25s}
 #loader .lpct{font-weight:800;color:var(--amber);letter-spacing:.2em;font-size:.8rem}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem clamp(1rem,4vw,3rem);background:linear-gradient(180deg,rgba(6,6,7,.94),rgba(6,6,7,0))}
@@ -39,9 +39,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .navlinks a:hover::after{width:100%}
 .skew{display:inline-flex;transform:skewX(-8deg)}
 .skew>span{display:inline-flex;align-items:center;gap:.5rem;transform:skewX(8deg)}
-.hire{white-space:nowrap;background:linear-gradient(135deg,#ff3b2a,#c40f14);color:#fff;box-shadow:0 10px 26px rgba(238,42,30,.4);font-weight:800;padding:.78rem 1.4rem;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;transition:transform .25s,background .25s}
-.hire:hover{transform:skewX(-8deg) translateY(-2px);background:#ff4530}
-#burger{display:none;border:1px solid var(--line);padding:.5rem .85rem;font-size:1.1rem;background:rgba(21,21,24,.7)}
+.hire{white-space:nowrap;background:linear-gradient(135deg,#d9b978,#9a7a3f);color:#fff;box-shadow:0 10px 26px rgba(198,161,91,.4);font-weight:800;padding:.78rem 1.4rem;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;transition:transform .25s,background .25s}
+.hire:hover{transform:skewX(-8deg) translateY(-2px);background:#e3c98f}
+#burger{display:none;border:1px solid var(--line);padding:.5rem .85rem;font-size:1.1rem;background:rgba(30,26,22,.7)}
 .hireShort{display:none}
 @media(max-width:920px){.navlinks{display:none}#burger{display:block}.logo{font-size:1.1rem}}
 @media(max-width:560px){.logo small{display:none}.hireFull{display:none}.hireShort{display:inline}.hire{padding:.62rem .9rem;font-size:.82rem}nav{padding:.75rem .9rem;gap:.5rem}}
@@ -54,12 +54,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .heroBg{position:absolute;inset:0;z-index:0}
 .heroBg img{position:absolute;top:0;right:-14%;width:128%;max-width:none;height:100%;object-fit:cover;object-position:center 36%;animation:heroZoom 14s ease-out both}
 @keyframes heroZoom{from{transform:scale(1.14)}to{transform:scale(1.02)}}
-.heroBg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,7,7,.96) 6%,rgba(10,7,7,.78) 40%,rgba(10,7,7,.12) 72%,rgba(10,7,7,.35)),linear-gradient(0deg,var(--bg) 1%,transparent 30%),linear-gradient(180deg,rgba(10,7,7,.75),transparent 24%)}
+.heroBg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,18,16,.96) 6%,rgba(20,18,16,.78) 40%,rgba(20,18,16,.12) 72%,rgba(20,18,16,.35)),linear-gradient(0deg,var(--bg) 1%,transparent 30%),linear-gradient(180deg,rgba(20,18,16,.75),transparent 24%)}
 .heroInner{position:relative;z-index:3;max-width:920px}
 .heroEyebrow{font-weight:800;letter-spacing:.34em;font-size:.8rem;color:var(--amber);text-transform:uppercase}
 .heroMeta{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;margin-top:2.2rem;font-weight:800;font-size:.92rem;text-transform:uppercase;letter-spacing:.08em;color:#e8ded2}
 .heroMeta b{color:var(--orange)}
-.avail{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line);border-radius:99px;padding:.5rem 1.05rem;font-size:.85rem;font-weight:700;background:rgba(16,16,19,.72);backdrop-filter:blur(6px)}
+.avail{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line);border-radius:99px;padding:.5rem 1.05rem;font-size:.85rem;font-weight:700;background:rgba(26,23,20,.72);backdrop-filter:blur(6px)}
 .avail i{width:9px;height:9px;border-radius:50%;background:#4ade80;flex:none;animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
 .hero h1{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.98;margin-top:1.4rem;font-size:clamp(3rem,10vw,9.6rem);letter-spacing:.005em}
@@ -76,9 +76,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .heroSub b{color:#fff}
 .ctaRow{display:flex;flex-wrap:wrap;gap:.95rem;margin-top:2.1rem;position:relative;z-index:3}
 .btn{padding:1.05rem 1.9rem;font-weight:800;font-size:.98rem;text-transform:uppercase;letter-spacing:.05em;border:1px solid transparent;transition:transform .25s,background .25s,border-color .25s}
-.btn.solid{background:linear-gradient(135deg,#ff3b2a,#c40f14);color:#fff;box-shadow:0 14px 34px rgba(238,42,30,.35)}
-.btn.solid:hover{transform:skewX(-8deg) translateY(-3px);background:#ff4530}
-.btn.ghost{border-color:rgba(245,242,236,.45);color:var(--ink);background:rgba(16,16,19,.45);backdrop-filter:blur(6px)}
+.btn.solid{background:linear-gradient(135deg,#d9b978,#9a7a3f);color:#fff;box-shadow:0 14px 34px rgba(198,161,91,.35)}
+.btn.solid:hover{transform:skewX(-8deg) translateY(-3px);background:#e3c98f}
+.btn.ghost{border-color:rgba(243,234,217,.45);color:var(--ink);background:rgba(26,23,20,.45);backdrop-filter:blur(6px)}
 .btn.ghost:hover{border-color:var(--orange);transform:skewX(-8deg) translateY(-3px)}
 .heroStats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.4rem;border-top:1px solid var(--line);padding-top:1.7rem;position:relative;z-index:3;max-width:1050px}
 .hstat b{white-space:nowrap;font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,5.5vw,3.8rem);display:inline-block;line-height:1}
@@ -123,7 +123,7 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .fbtn:hover{border-color:var(--orange);color:var(--ink)}
 .fbtn.on{background:var(--orange);border-color:var(--orange);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem;margin-top:2.4rem;align-items:start}
-.card{position:relative;overflow:hidden;cursor:pointer;background:var(--panel);grid-column:span 3;aspect-ratio:4/4.7;border-radius:18px;border:1px solid rgba(245,242,236,.08)}
+.card{position:relative;overflow:hidden;cursor:pointer;background:var(--panel);grid-column:span 3;aspect-ratio:4/4.7;border-radius:18px;border:1px solid rgba(243,234,217,.08)}
 .card.wide{grid-column:span 6;aspect-ratio:16/10.6;min-height:0}
 .card.tall{aspect-ratio:4/5.4}
 .card.hide{display:none}
@@ -136,8 +136,8 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 @media(hover:none){.card .veil{opacity:.85}.card .meta{opacity:1;transform:none}}
 .card .cat{font-size:.78rem;font-weight:800;color:var(--amber);text-transform:uppercase;letter-spacing:.14em}
 .card h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.08;margin-top:.35rem}
-.card .num{position:absolute;top:1rem;left:1.1rem;z-index:2;font-family:var(--display);background:rgba(9,9,11,.6);border:1px solid rgba(245,242,236,.25);padding:.25rem .65rem;border-radius:99px;font-size:.82rem}
-.card .count{position:absolute;top:1rem;right:1rem;z-index:2;background:rgba(9,9,11,.65);border:1px solid rgba(245,242,236,.25);padding:.28rem .7rem;border-radius:99px;font-size:.8rem;font-weight:800}
+.card .num{position:absolute;top:1rem;left:1.1rem;z-index:2;font-family:var(--display);background:rgba(9,9,11,.6);border:1px solid rgba(243,234,217,.25);padding:.25rem .65rem;border-radius:99px;font-size:.82rem}
+.card .count{position:absolute;top:1rem;right:1rem;z-index:2;background:rgba(9,9,11,.65);border:1px solid rgba(243,234,217,.25);padding:.28rem .7rem;border-radius:99px;font-size:.8rem;font-weight:800}
 .card .open{position:absolute;bottom:1rem;right:1rem;z-index:2;width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:800;opacity:0;transform:translateY(8px);transition:all .35s}
 .card:hover .open{opacity:1;transform:none}
 @media(max-width:980px){.grid{grid-template-columns:repeat(6,1fr)}.card{grid-column:span 3}.card.wide{grid-column:span 6;aspect-ratio:16/10}.card.tall{aspect-ratio:4/4.7}}
@@ -149,12 +149,12 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .filmFrame{position:relative;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 70px rgba(0,0,0,.5)}
 .filmFrame video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
 .filmPlay{position:absolute;inset:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;background:linear-gradient(180deg,rgba(5,5,6,.08),rgba(5,5,6,.55));color:#fff;transition:opacity .35s}
-.filmPlay .disc{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#ff3b2a,#c40f14);display:flex;align-items:center;justify-content:center;font-size:1.9rem;padding-left:.35rem;box-shadow:0 16px 40px rgba(238,42,30,.5);transition:transform .3s}
+.filmPlay .disc{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#d9b978,#9a7a3f);display:flex;align-items:center;justify-content:center;font-size:1.9rem;padding-left:.35rem;box-shadow:0 16px 40px rgba(198,161,91,.5);transition:transform .3s}
 .filmPlay:hover .disc{transform:scale(1.1)}
 .filmPlay .playLbl{font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.92rem;text-shadow:0 2px 14px rgba(0,0,0,.8)}
 .filmFrame.playing .filmPlay{opacity:0;pointer-events:none}
 .filmBadge{position:absolute;top:1rem;left:1rem;z-index:2;background:var(--orange);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.5rem .9rem;transform:skewX(-8deg);pointer-events:none}
-.filmDur{position:absolute;top:1rem;right:1rem;z-index:2;background:rgba(9,9,11,.72);border:1px solid rgba(245,242,236,.3);padding:.32rem .75rem;border-radius:99px;font-size:.82rem;font-weight:800;pointer-events:none;direction:ltr}
+.filmDur{position:absolute;top:1rem;right:1rem;z-index:2;background:rgba(9,9,11,.72);border:1px solid rgba(243,234,217,.3);padding:.32rem .75rem;border-radius:99px;font-size:.82rem;font-weight:800;pointer-events:none;direction:ltr}
 [dir="rtl"] .filmBadge{left:auto;right:1rem;transform:skewX(8deg)}
 [dir="rtl"] .filmDur{right:auto;left:1rem}
 [dir="rtl"] .filmPlay .disc{padding-left:0;padding-right:.35rem}
@@ -165,7 +165,7 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .filmInfo p b{color:var(--ink)}
 </style>
 <style>
-.langToggle{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:rgba(21,21,24,.78);flex:none;direction:ltr}
+.langToggle{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:rgba(30,26,22,.78);flex:none;direction:ltr}
 .langToggle button{padding:.55rem .95rem;font-weight:800;font-size:.9rem;color:var(--muted);min-height:2.45rem;transition:all .25s;line-height:1}
 .langToggle button:hover{color:var(--ink)}
 .langToggle button.on{background:var(--orange);color:#fff}
@@ -198,7 +198,7 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 [dir="rtl"] .waFloat{right:auto;left:1.1rem}
 [dir="rtl"] #progress{left:auto;right:0}
 [dir="rtl"] .heroBg img{right:auto;left:-14%}
-[dir="rtl"] .heroBg::after{background:linear-gradient(270deg,rgba(10,7,7,.96) 6%,rgba(10,7,7,.78) 40%,rgba(10,7,7,.12) 72%,rgba(10,7,7,.35)),linear-gradient(0deg,var(--bg) 1%,transparent 30%),linear-gradient(180deg,rgba(10,7,7,.75),transparent 24%)}
+[dir="rtl"] .heroBg::after{background:linear-gradient(270deg,rgba(20,18,16,.96) 6%,rgba(20,18,16,.78) 40%,rgba(20,18,16,.12) 72%,rgba(20,18,16,.35)),linear-gradient(0deg,var(--bg) 1%,transparent 30%),linear-gradient(180deg,rgba(20,18,16,.75),transparent 24%)}
 [dir="rtl"] .heroMeta b,[dir="rtl"] .result b,[dir="rtl"] .lbCount{direction:ltr;unicode-bidi:embed}
 [dir="rtl"] .navlinks a::after{left:auto;right:0}
 [dir="rtl"] .mtrack{animation-direction:reverse}
@@ -242,14 +242,14 @@ body .pkg h3{font-size:clamp(1.35rem,2.4vw,1.9rem)}
 <div id="loader" aria-hidden="true"><div class="lname">Ahmed <em>Mustafa</em></div><div class="lsub" data-i18n="roleCity">GRAPHIC DESIGNER · ABU DHABI</div><div class="lbar"><i id="lfill"></i></div><div class="lpct" id="lpct">0%</div></div>
 <nav>
   <a class="logo" href="#top">Ahmed <em>Mustafa</em><small data-i18n="roleCity">GRAPHIC DESIGNER · ABU DHABI</small></a>
-  <div class="navlinks"><a href="#work" data-i18n="navWork">Work</a><a href="#services" data-i18n="navServices">Services</a><a href="#sectors" data-i18n="navSectors">Sectors</a><a href="#about" data-i18n="navAbout">About</a><a href="#packages" data-i18n="navPackages">Packages</a><a href="#contact" data-i18n="navContact">Contact</a></div>
+  <div class="navlinks"><a href="#work" data-i18n="navWork">Work</a><a href="#services" data-i18n="navServices">Services</a><a href="#sectors" data-i18n="navSectors">Sectors</a><a href="#about" data-i18n="navAbout">About</a><a href="#packages" data-i18n="navPackages">Packages</a><a href="#testimonials" data-i18n="navTesti">Testimonials</a><a href="#contact" data-i18n="navContact">Contact</a></div>
   <div style="display:flex;gap:.7rem;align-items:center"><div class="langToggle" role="group" aria-label="Language / اللغة"><button type="button" data-lang="en" class="on">EN</button><button type="button" data-lang="ar">عربي</button></div>
     <a class="skew hire" href="https://wa.me/971506627524?text=Hi%20Ahmed%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span><span class="hireFull" data-i18n="hireFull">Start a project ↗</span><span class="hireShort" data-i18n="hireShort">Start ↗</span></span></a>
     <button id="burger" aria-label="Open menu">☰</button>
   </div>
 </nav>
 <div id="menu"><button id="menuClose" aria-label="Close menu">✕</button>
-  <a href="#work" data-i18n="navWork">Work</a><a href="#services" data-i18n="navServices">Services</a><a href="#sectors" data-i18n="navSectors">Sectors</a><a href="#about" data-i18n="navAbout">About</a><a href="#packages" data-i18n="navPackages">Packages</a><a href="#contact" data-i18n="navContact">Contact</a>
+  <a href="#work" data-i18n="navWork">Work</a><a href="#services" data-i18n="navServices">Services</a><a href="#sectors" data-i18n="navSectors">Sectors</a><a href="#about" data-i18n="navAbout">About</a><a href="#packages" data-i18n="navPackages">Packages</a><a href="#testimonials" data-i18n="navTesti">Testimonials</a><a href="#contact" data-i18n="navContact">Contact</a>
   <div class="langToggle" role="group" aria-label="Language / اللغة"><button type="button" data-lang="en" class="on">EN</button><button type="button" data-lang="ar">عربي</button></div>
 </div>
 <header class="hero" id="top">
@@ -296,7 +296,7 @@ body .pkg h3{font-size:clamp(1.35rem,2.4vw,1.9rem)}
   <style>
 .recent{margin-top:3.2rem}.recentHead{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
 .recentGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
-.rcard{position:relative;overflow:hidden;border-radius:18px;border:1px solid rgba(245,242,236,.1);background:var(--panel);aspect-ratio:4/4.4;display:block}
+.rcard{position:relative;overflow:hidden;border-radius:18px;border:1px solid rgba(243,234,217,.1);background:var(--panel);aspect-ratio:4/4.4;display:block}
 .rcard img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.22,1,.36,1)}
 .rcard:hover img{transform:scale(1.05)}
 .rcard .rinfo{position:absolute;inset:auto 0 0;padding:2.6rem 1.1rem 1rem;background:linear-gradient(transparent,rgba(5,4,4,.92))}
@@ -336,15 +336,15 @@ body .pkg h3{font-size:clamp(1.35rem,2.4vw,1.9rem)}
 .srow:hover h3 .no,.srow.open h3 .no{color:#fff}
 .srow .sdesc{color:var(--muted);line-height:1.85;font-size:1.02rem;position:relative;z-index:1;transition:color .3s}
 .srow:hover .sdesc,.srow.open .sdesc{color:#fff3e8}
-.sbody{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.22,1,.36,1);background:rgba(238,42,30,.07)}
+.sbody{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.22,1,.36,1);background:rgba(198,161,91,.07)}
 .sbody .inner{padding:1.4rem clamp(.4rem,2vw,1.4rem) 2rem}
 .sbody ul{list-style:none;display:flex;flex-wrap:wrap;gap:.55rem}
-.sbody li{border:1px solid rgba(255,138,92,.5);color:var(--amber);border-radius:99px;padding:.48rem 1rem;font-size:.88rem;font-weight:700}
+.sbody li{border:1px solid rgba(227,201,143,.5);color:var(--amber);border-radius:99px;padding:.48rem 1rem;font-size:.88rem;font-weight:700}
 @media(max-width:760px){.srow{grid-template-columns:1fr;gap:.5rem;padding:1.7rem .4rem}}
 .sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:3rem}
 .sector{background:var(--panel);border:1px solid var(--line);padding:2rem 1.6rem;position:relative;overflow:hidden;transition:transform .35s,border-color .35s}
-.sector:hover{transform:translateY(-8px);border-color:rgba(238,42,30,.6)}
-.sector .no{font-family:var(--display);font-size:3rem;color:transparent;-webkit-text-stroke:1.5px rgba(238,42,30,.85);line-height:1}
+.sector:hover{transform:translateY(-8px);border-color:rgba(198,161,91,.6)}
+.sector .no{font-family:var(--display);font-size:3rem;color:transparent;-webkit-text-stroke:1.5px rgba(198,161,91,.85);line-height:1}
 .sector h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.6rem;margin-top:1.1rem;line-height:1.15}
 .sector p{color:var(--muted);line-height:1.85;margin-top:.7rem;font-size:.98rem}
 @media(max-width:980px){.sectors{grid-template-columns:repeat(2,1fr)}}
@@ -352,10 +352,10 @@ body .pkg h3{font-size:clamp(1.35rem,2.4vw,1.9rem)}
 .brands{margin-top:1.1rem;border:1px solid var(--line);padding:2rem clamp(1rem,3vw,2.4rem);background:var(--bg2);position:relative;overflow:hidden}
 .brands h3{font-weight:800;font-size:.82rem;letter-spacing:.3em;color:var(--orange);text-transform:uppercase}
 .brandNames{display:flex;flex-wrap:wrap;gap:.8rem 2.4rem;margin-top:1.3rem;align-items:baseline}
-.brandNames span{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.2rem,3vw,1.9rem);color:rgba(245,242,236,.72);transition:color .3s}
+.brandNames span{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.2rem,3vw,1.9rem);color:rgba(243,234,217,.72);transition:color .3s}
 .brandNames span:hover{color:var(--orange)}
 .results{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.1rem}
-.result{border:1px solid var(--line);padding:1.9rem 1.6rem;background:linear-gradient(165deg,rgba(238,42,30,.13),rgba(21,21,24,.5))}
+.result{border:1px solid var(--line);padding:1.9rem 1.6rem;background:linear-gradient(165deg,rgba(198,161,91,.13),rgba(30,26,22,.5))}
 .result b{font-family:var(--display);font-weight:400;font-size:3.2rem;color:var(--amber);line-height:1}
 .result p{color:var(--muted);line-height:1.85;margin-top:.6rem}
 .result p b{font-family:var(--sans);font-size:1rem;color:var(--ink);font-weight:800}
@@ -380,13 +380,13 @@ body .pkg h3{font-size:clamp(1.35rem,2.4vw,1.9rem)}
 .tool span{color:var(--amber);font-weight:800}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:3rem}
 .step{background:var(--panel);border:1px solid var(--line);padding:2rem 1.6rem;transition:transform .35s,border-color .35s}
-.step:hover{transform:translateY(-8px);border-color:rgba(238,42,30,.6)}
-.step .n{font-family:var(--display);font-size:3.6rem;color:transparent;-webkit-text-stroke:1.5px rgba(238,42,30,.85);line-height:1}
+.step:hover{transform:translateY(-8px);border-color:rgba(198,161,91,.6)}
+.step .n{font-family:var(--display);font-size:3.6rem;color:transparent;-webkit-text-stroke:1.5px rgba(198,161,91,.85);line-height:1}
 .step h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.6rem;margin-top:1rem}
 .step p{color:var(--muted);line-height:1.85;margin-top:.6rem}
 @media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:540px){.steps{grid-template-columns:1fr}}
-.contact{text-align:center;overflow:hidden;max-width:none;background:radial-gradient(55% 60% at 50% 115%,rgba(238,42,30,.3),transparent 70%)}
+.contact{text-align:center;overflow:hidden;max-width:none;background:radial-gradient(55% 60% at 50% 115%,rgba(198,161,91,.3),transparent 70%)}
 .contact .inner{max-width:1100px;margin:0 auto;position:relative}
 .contact h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(3.2rem,11vw,8.5rem);line-height:.98;margin-top:.8rem}
 .contact h2 .org{color:var(--orange)}
@@ -394,10 +394,10 @@ body .pkg h3{font-size:clamp(1.35rem,2.4vw,1.9rem)}
 .contact .sub{color:var(--muted);font-size:1.12rem;line-height:1.9;max-width:40rem;margin:1.4rem auto 0}
 .contact .sub b{color:var(--ink)}
 .contactBtns{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem;margin-top:2.8rem}
-.cbtn{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--line);border-radius:99px;padding:1rem 1.6rem;font-weight:800;background:rgba(21,21,24,.6);transition:all .25s;min-height:52px}
-.cbtn:hover{border-color:var(--orange);transform:translateY(-3px);background:rgba(238,42,30,.14)}
-.cbtn.main{background:linear-gradient(135deg,#ff3b2a,#c40f14);color:#fff;border-color:transparent;font-size:1.08rem;padding:1.15rem 2.2rem}
-.cbtn.main:hover{background:#ff4530}
+.cbtn{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--line);border-radius:99px;padding:1rem 1.6rem;font-weight:800;background:rgba(30,26,22,.6);transition:all .25s;min-height:52px}
+.cbtn:hover{border-color:var(--orange);transform:translateY(-3px);background:rgba(198,161,91,.14)}
+.cbtn.main{background:linear-gradient(135deg,#d9b978,#9a7a3f);color:#fff;border-color:transparent;font-size:1.08rem;padding:1.15rem 2.2rem}
+.cbtn.main:hover{background:#e3c98f}
 .cbtn svg{width:21px;height:21px;flex:none}
 footer{border-top:1px solid var(--line);padding:2.2rem clamp(1rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;color:var(--muted);font-size:.92rem;max-width:1520px;margin:0 auto}
 footer .flogo{font-family:var(--display);text-transform:uppercase;color:var(--ink);font-size:1.3rem}
@@ -410,7 +410,7 @@ footer .flogo em{font-style:normal;color:var(--orange)}
 .lbTop{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,3vw,2rem);gap:1rem}
 .lbTop .t b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.5rem,4vw,2.4rem);display:block;line-height:1.1}
 .lbTop .t span{color:var(--amber);font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.16em}
-.lbBtn{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:rgba(21,21,24,.8);font-size:1.25rem;flex:none;transition:all .25s}
+.lbBtn{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:rgba(30,26,22,.8);font-size:1.25rem;flex:none;transition:all .25s}
 .lbBtn:hover{background:var(--orange);color:#fff}
 .lbStage{flex:1;display:flex;align-items:center;justify-content:center;gap:.8rem;padding:0 clamp(.6rem,2vw,1.6rem);min-height:0;position:relative}
 .lbStage img{max-width:min(1150px,100%);max-height:100%;box-shadow:0 30px 80px rgba(0,0,0,.65);object-fit:contain}
@@ -481,14 +481,14 @@ footer .flogo em{font-style:normal;color:var(--orange)}
 .pkgGrid{margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
 .pkg{border:1px solid var(--line);background:var(--panel);padding:2rem 1.7rem;display:flex;flex-direction:column;gap:1rem;transition:transform .3s,border-color .3s}
 .pkg:hover{transform:translateY(-6px);border-color:var(--orange)}
-.pkg.hot{border-color:var(--orange);background:linear-gradient(180deg,rgba(238,42,30,.16),var(--panel) 55%)}
+.pkg.hot{border-color:var(--orange);background:linear-gradient(180deg,rgba(198,161,91,.16),var(--panel) 55%)}
 .pkg .ptag{font-weight:800;font-size:.72rem;letter-spacing:.28em;color:var(--amber);text-transform:uppercase}
 .pkg h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.1}
 .pkg .price{font-size:1.55rem;font-weight:800;color:var(--ink)}
 .pkg .price small{display:block;font-size:.82rem;font-weight:600;color:var(--muted);margin-top:.25rem}
 .pkg ul{list-style:none;color:var(--muted);line-height:2;font-size:.98rem;flex:1}
 .pkg ul li::before{content:"✦ ";color:var(--orange)}
-.pkg .quote{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;background:linear-gradient(135deg,#ff3b2a,#c40f14);color:#fff;font-weight:800;padding:.95rem 1.2rem;text-transform:uppercase;letter-spacing:.04em;min-height:52px;transition:transform .25s}
+.pkg .quote{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;background:linear-gradient(135deg,#d9b978,#9a7a3f);color:#fff;font-weight:800;padding:.95rem 1.2rem;text-transform:uppercase;letter-spacing:.04em;min-height:52px;transition:transform .25s}
 .pkg .quote:hover{transform:translateY(-2px)}
 .pkgNote{margin-top:1.6rem;color:var(--muted);line-height:1.85;max-width:56rem}
 .pkgNote b{color:var(--ink)}
@@ -529,6 +529,28 @@ footer .flogo em{font-style:normal;color:var(--orange)}
     <a class="cbtn" href="https://www.behance.net/Ahmed-Mustafa" target="_blank" rel="noopener">Behance ↗</a>
     <a class="cbtn" href="https://www.linkedin.com/in/ahmed-mustafa-68365a425/" target="_blank" rel="noopener">LinkedIn ↗</a>
     <a class="cbtn cvClone" href="#contact" download data-i18n="cvPdf">⬇ CV (PDF)</a>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="secHead">
+    <div><div class="secTag reveal" data-i18n="testiTag">06 — Testimonials</div>
+    <h2 class="big reveal" data-i18n="testiH2">What clients<br><span class="org">say</span></h2></div>
+    <p class="lead reveal" data-i18n="testiLead">Sample testimonial layout — real client words will replace these placeholders once collected with permission.</p>
+  </div>
+  <div class="testiGrid">
+    <figure class="testi reveal"><div class="stars">★★★★★</div>
+      <blockquote data-i18n="testi1">“Sample quote — replace with a real client testimonial about the brand identity work.”</blockquote>
+      <figcaption class="who"><span class="ava">?</span><span><b data-i18n="testiName">Client name</b><span data-i18n="testiRole1">Role · Brand / Company</span></span></figcaption>
+      <span class="sampleTag" data-i18n="testiSample">Sample — to be replaced</span></figure>
+    <figure class="testi reveal"><div class="stars">★★★★★</div>
+      <blockquote data-i18n="testi2">“Sample quote — replace with a real client testimonial about the social media designs.”</blockquote>
+      <figcaption class="who"><span class="ava">?</span><span><b data-i18n="testiName">Client name</b><span data-i18n="testiRole2">Role · Cafe / Restaurant</span></span></figcaption>
+      <span class="sampleTag" data-i18n="testiSample">Sample — to be replaced</span></figure>
+    <figure class="testi reveal"><div class="stars">★★★★★</div>
+      <blockquote data-i18n="testi3">“Sample quote — replace with a real client testimonial about packaging and print quality.”</blockquote>
+      <figcaption class="who"><span class="ava">?</span><span><b data-i18n="testiName">Client name</b><span data-i18n="testiRole3">Role · Brand / Company</span></span></figcaption>
+      <span class="sampleTag" data-i18n="testiSample">Sample — to be replaced</span></figure>
   </div>
 </section>
 <section id="contact" class="contact">
@@ -706,7 +728,7 @@ $$("#menu a").forEach(function(a){a.addEventListener("click",function(){$("#menu
 })();
 /* ---- language EN / عربي ---- */
 var LANG="en";
-var AR_TEXT={"roleCity": "مصمم جرافيك · أبوظبي", "navWork": "أعمالي", "navServices": "خدماتي", "navSectors": "القطاعات", "navAbout": "عني", "navContact": "تواصل", "navPackages": "الباقات", "pkgTag": "05 — الباقات والأسعار", "pkgH2": "باقات <span class=\"org\">واضحة</span>،<br>من غير مفاجآت", "pkgLead": "نطاقات بداية للشغل اللي المطاعم والكافيهات بيطلبوه أكتر. <b>دوس على أي باقة</b> واطلب عرض سعرك بالضبط على واتساب.", "pkg1Tag": "تطوير", "pkg1H": "تطوير الشعار", "pkg2Tag": "الأكتر طلبًا", "pkg2H": "الهوية البصرية", "pkg3Tag": "إطلاق", "pkg3H": "هوية + شهر سوشيال", "pkgRange": "نطاق استرشادي", "pkg1List": "<li>تعديل وتنضيف الشعار</li><li>نسخ عربي وإنجليزي</li><li>ملفات فيكتور نهائية</li><li>تحديث أساسي للألوان والخط</li>", "pkg2List": "<li>نظام شعار — عربي وإنجليزي</li><li>ألوان وخطوط وباترن</li><li>دليل استخدام البراند</li><li>مطبوعات وتطبيقات أساسية</li>", "pkg3List": "<li>هوية بصرية كاملة</li><li>شهر تصميمات سوشيال ميديا</li><li>تطبيقات منيو / تغليف</li><li>نظام محتوى جاهز للإطلاق</li>", "quoteBtn": "اطلب عرض سعر على واتساب ↖", "pkgNote": "النطاقات دي استرشادية — <b>عرض سعرك النهائي</b> بيتحدد حسب النطاق والمخرجات والمدة، وبيتأكد قبل ما نبدأ. <b>دفعة أولى 50%</b> بتحجز المشروع. محتاج سوشيال بس، أو منيو، أو تغليف؟ اطلب عرض سعر مخصص.", "hireFull": "ابدأ مشروعك ↖", "hireShort": "ابدأ ↖", "heroEyebrow": "أحمد مصطفى · مصمم جرافيك · أبوظبي", "heroH1": "<span class=\"row\"><span>مش مجرد</span></span><span class=\"row\"><span>تصميم<span class=\"org\">…</span></span></span><span class=\"row\"><span>دي <span class=\"org\">علامة</span></span></span><span class=\"row\"><span>بتتفتكر<span class=\"org\">.</span></span></span>", "heroSub": "من أول سكتش لحد ملف الطباعة النهائي، بدوّر على الزاوية اللي محدش شافها — <b>هويات بصرية وحملات سوشيال ميديا وتغليف</b> بالعربي والإنجليزي لبراندات في <b>الإمارات والسعودية والخليج</b>.", "heroCta1": "كلّمني — ابدأ مشروعك ↖", "heroCta2": "شوف الشغل ↓", "heroMeta": "<span><b>7+</b> سنين خبرة في التصميم</span><span><b>50+</b> مشروع تم تسليمه</span><span><b>3</b> سنين في الإمارات</span><span>عربي <b>+</b> إنجليزي</span>", "rcTamamTag": "هوية بصرية · عقارات", "rcTamamT": "TaMaM | تمام", "rcTamamD": "هوية عقارية كاملة بلغتين: لوجو برجين TM، نظام زمردي وذهبي، ورقيات وقوالب سوشيال وموكابس.", "tmTag": "هوية مميزة · عقارات", "tmH": "TaMaM | تمام للعقارات", "tmLead": "هوية بصرية كاملة بلغتين مبنية على الاكتمال والثقة: حرفا T وM على شكل برجين وبوابة، بالزمردي الغامق والذهبي والعاجي — نظام لوجو ودليل هوية وورقيات وقوالب سوشيال وموكابس عقارية.", "tmM1": "نظام لوجو — فاتح / غامق / مونو", "tmM2": "زمردي غامق #0B3D2E · ذهبي #C6A15B · عاجي", "tmM3": "Cinzel + Montserrat · عربي GE Elegant Bold", "tmM4": "ورقيات · سوشيال · لافتات · تغليف", "tmCap0": "استقبال المكتب", "tmCap1": "واجهة مبنى", "tmCap2": "بيلبورد", "tmCap3": "بوكس تسليم المفاتيح", "tmCap4": "فولدر العقارات", "tmCap5": "تطبيق الموبايل", "tmCap6": "براندنج العربية", "tmCap7": "جناح المعرض", "rcTag": "أحدث الشغل — ديسمبر 2026", "rcH": "جديد من الاستوديو", "rcLead": "أحدث الهويات والحملات — مرتبة في الأول عشان تشوف الشغل رايح فين دلوقتي.", "rcFjTag": "سوشيال ميديا · مطعم هندي", "rcFjT": "Food Junction", "rcFjD": "ست تصميمات إنجليزي/هندي جريئة باتجاهات انفجار التوابل والتراث الهندي.", "rcMashTag": "حملة سوشيال · مشويات إماراتية", "rcMashT": "مشوى الدار", "rcMashD": "حملة إماراتية 15 قطعة: بوستات ومنيوهات وتغليف بالرملي والذهبي والبني.", "rcLaffaTag": "حملة سوشيال · برجر وشاورما", "rcLaffaT": "لفة وبرجر", "rcLaffaD": "حملة مرسومة بالأخضر المزرق والكريمي والأحمر، نص إماراتي ومنيو ولوجو واضح في كل تصميم.", "rcMagicTag": "عينات سوشيال · كافيه متنقل", "rcMagicT": "The Magic Blend Café", "rcMagicD": "عينات إعادة إطلاق بتبيع حجوزات الفعاليات مش القهوة بس: منظور قسري ومن فوق وماكرو.", "workTag": "01 — أعمالي", "workH2": "رحلتي الإبداعية<br><span class=\"org\">— 2026</span>", "workLead": "أقوى شغلي وتجاربي الإبداعية — هويات وحملات وتغليف وفيجوالز رئيسية لبراندات في <b>الإمارات والسعودية ومصر</b>، بالعربي والإنجليزي. دوس على أي مشروع عشان يفتح بملء الشاشة.", "workNote": "مزيج من شغل عملاء وحملات إبداعية. الأرشيف الكامل — 56 مشروع منشور — موجود على <a href=\"https://www.behance.net/Ahmed-Mustafa\" target=\"_blank\" rel=\"noopener\">Behance ↖</a>", "filmBadge": "أحدث فيلم", "filmPlay": "شوف الفيلم — بالصوت", "filmTag": "مشروع مميز · فيلم براند", "filmTitle": "Viaggio <span>كافيه وورد</span>", "filmDesc": "أحدث مشاريعي، محكي كفيلم: <b>إعادة تصميم كاملة لهوية</b> كافيه ومحل ورد في <b>الشهامة، أبوظبي</b> — من أول سكتش لحد الشعار النهائي والتغليف وواجهة المحل، بتعليق صوتي إماراتي مليان طاقة.", "filmChip1": "سكتش ← شعار نهائي", "filmChip2": "تغليف", "filmChip3": "واجهة محل", "filmChip4": "فيلم بتعليق صوتي", "svcTag": "02 — خدماتي", "svcH2": "خدماتي <span class=\"org\">الإبداعية</span>", "svcLead": "مصمم واحد مسؤول عن الرحلة كلها — من الفكرة لحد الإنتاج — عشان مفيش حاجة تضيع بين الفكرة والمنتج المطبوع. <b>دوس على أي خدمة</b> عشان تشوف اللي جواها.", "secTag": "03 — القطاعات والبراندات", "secH2": "خبرة مثبتة في<br><span class=\"outline\">قطاعات مختلفة</span>", "secLead": "أكتر من <b>50 مشروع تم تسليمه</b> لبراندات في الإمارات والخليج ومصر — من إعادة بناء هوية مستشفى بالكامل لحملة فينتك متعددة القنوات.", "sector1T": "السلع الاستهلاكية والمنتجات", "sector1D": "تغليف وفيجوالز منتجات بتبيع من على الرف وبتتصور بشكل يخطف العين للسوشيال — Heinz وTropicana وAlmarai وHoHos.", "sector2T": "الأكل والمشروبات", "sector2D": "هويات وأنظمة سوشيال ميديا لمطاعم وكافيهات وبراندات عصير — Frush وBloom Coffee والعبور وبراندات برجر.", "sector3T": "الرعاية الصحية", "sector3D": "إعادة بناء هوية مستشفى LifeCare بالكامل — الهوية واللافتات والمطبوعات وحضور سوشيال بالعربي والإنجليزي.", "sector4T": "الفينتك والسيارات", "sector4D": "إعلانات جريئة لـ Tabby، وفيجوالز سينمائية لـ Audi وToyota وBMW وChevrolet وVolkswagen.", "brandsT": "براندات صممت لها", "result1": "<b>سنين خبرة</b> — تلاتة منهم في الإمارات، بصمم يوميًا لعملاء في أبوظبي ودبي والخليج.", "result2": "<b>مشروع تم تسليمه</b> — هويات وحملات وتغليف وطباعة، من البريف لحد ملف الإنتاج.", "result3": "<b>لغتين للتصميم</b> — العربي والإنجليزي في نظام بصري واحد، وخط عربي مصمم مخصوص مش مجرد مترجم.", "aboutTag": "04 — عني", "aboutH2": "مصمم.<br><span class=\"org\">مهووس بالتفاصيل.</span>", "badgeName": "أحمد مصطفى", "badgeSub": "هوية بالخط العربي · أبوظبي، الإمارات", "aboutP1": "أنا <b>أحمد مصطفى</b>، مصمم جرافيك بيتكلم لغتين ومقيم في <b>أبوظبي</b>، بخبرة <b>7 سنين — 3 منهم في الإمارات</b>. سلّمت <b>أكتر من 50 مشروع</b> في السلع الاستهلاكية والأكل والمشروبات والرعاية الصحية والفينتك، منهم إعادة بناء هوية مستشفى بالكامل وحملة فينتك متعددة القنوات.", "aboutP2": "في <b>Loto للإعلان والطباعة</b> بصمم وبشرف على إنتاج الطباعة داخل الشركة، وباخد البريف من الفكرة لحد الملف النهائي — هويات وحملات وتغليف وسوشيال ميديا للأسواق العربية والإنجليزية، وبشغل لبراندات زي Tabby وBloom Coffee وMG للعود والبخور.", "tl1W": "2023 — الآن", "tl1T": "مصمم جرافيك · Loto للإعلان والطباعة، أبوظبي", "tl1D": "هويات بصرية وحملات وتغليف وسوشيال ميديا وإنتاج طباعة داخلي لعملاء في الأكل والمشروبات والرعاية الصحية والتجزئة في الإمارات والخليج.", "tl2W": "2019 — 2023", "tl2T": "مصمم جرافيك · فريلانس ووكالات، مصر", "tl2D": "هويات كاملة وإعادة بناء براندات بأدلة استخدام وموك أبس، وسوشيال ميديا وطباعة لبراندات محلية — بتركيز على الأكل والسلع الاستهلاكية.", "tl3W": "التعليم", "tl3T": "بكالوريوس تجارة، تجارة خارجية — 2020", "tl3D": "المعهد العالي للعلوم والتكنولوجيا، مصر. تدريب متخصص في الفوتوشوب والدمج، وتصميم الطباعة، والبراندنج والسوشيال ميديا.", "toolAI": "أدوات ذكاء اصطناعي · Midjourney · Firefly", "toolAr": "العربي · لغة أم", "toolEn": "الإنجليزي · احترافي", "cvBtn": "⬇ حمّل سيرتي الذاتية", "contactTag": "06 — تواصل معايا", "contactH2": "يلا نبني<br><span class=\"org\">علامة</span><br><span class=\"outline\">بتتفتكر</span>", "contactSub": "بتوظّف مصمم لفريقك في <b>الإمارات أو السعودية</b>؟ بتبني براند محتاج <b>هوية وحملة</b>؟ ابعتلي على واتساب ويلا نبدأ النهاردة.", "waBtn": "واتساب · <span dir=\"ltr\">+971 50 662 7524</span>", "cvPdf": "⬇ السيرة الذاتية (PDF)", "footerMid": "مصمم جرافيك · هوية بصرية · سوشيال ميديا · طباعة — أبوظبي، الإمارات", "footerCopy": "© 2026 أحمد مصطفى"};
+var AR_TEXT={"roleCity": "مصمم جرافيك · أبوظبي", "navWork": "أعمالي", "navServices": "خدماتي", "navSectors": "القطاعات", "navAbout": "عني", "navContact": "تواصل","navTesti":"آراء العملاء","testiTag":"06 — آراء العملاء","testiH2":"ماذا يقول<br><span class=\"org\">العملاء</span>","testiLead":"نموذج لعرض آراء العملاء — سيتم استبداله بكلمات حقيقية من العملاء بعد جمعها بإذنهم.","testi1":"«نص نموذجي — يُستبدل برأي حقيقي من عميل عن أعمال الهوية البصرية.»","testi2":"«نص نموذجي — يُستبدل برأي حقيقي من عميل عن تصميمات السوشيال ميديا.»","testi3":"«نص نموذجي — يُستبدل برأي حقيقي من عميل عن جودة التغليف والطباعة.»","testiName":"اسم العميل","testiRole1":"المسمى · البراند / الشركة","testiRole2":"المسمى · كافيه / مطعم","testiRole3":"المسمى · البراند / الشركة","testiSample":"نموذج — سيتم استبداله", "navPackages": "الباقات", "pkgTag": "05 — الباقات والأسعار", "pkgH2": "باقات <span class=\"org\">واضحة</span>،<br>من غير مفاجآت", "pkgLead": "نطاقات بداية للشغل اللي المطاعم والكافيهات بيطلبوه أكتر. <b>دوس على أي باقة</b> واطلب عرض سعرك بالضبط على واتساب.", "pkg1Tag": "تطوير", "pkg1H": "تطوير الشعار", "pkg2Tag": "الأكتر طلبًا", "pkg2H": "الهوية البصرية", "pkg3Tag": "إطلاق", "pkg3H": "هوية + شهر سوشيال", "pkgRange": "نطاق استرشادي", "pkg1List": "<li>تعديل وتنضيف الشعار</li><li>نسخ عربي وإنجليزي</li><li>ملفات فيكتور نهائية</li><li>تحديث أساسي للألوان والخط</li>", "pkg2List": "<li>نظام شعار — عربي وإنجليزي</li><li>ألوان وخطوط وباترن</li><li>دليل استخدام البراند</li><li>مطبوعات وتطبيقات أساسية</li>", "pkg3List": "<li>هوية بصرية كاملة</li><li>شهر تصميمات سوشيال ميديا</li><li>تطبيقات منيو / تغليف</li><li>نظام محتوى جاهز للإطلاق</li>", "quoteBtn": "اطلب عرض سعر على واتساب ↖", "pkgNote": "النطاقات دي استرشادية — <b>عرض سعرك النهائي</b> بيتحدد حسب النطاق والمخرجات والمدة، وبيتأكد قبل ما نبدأ. <b>دفعة أولى 50%</b> بتحجز المشروع. محتاج سوشيال بس، أو منيو، أو تغليف؟ اطلب عرض سعر مخصص.", "hireFull": "ابدأ مشروعك ↖", "hireShort": "ابدأ ↖", "heroEyebrow": "أحمد مصطفى · مصمم جرافيك · أبوظبي", "heroH1": "<span class=\"row\"><span>مش مجرد</span></span><span class=\"row\"><span>تصميم<span class=\"org\">…</span></span></span><span class=\"row\"><span>دي <span class=\"org\">علامة</span></span></span><span class=\"row\"><span>بتتفتكر<span class=\"org\">.</span></span></span>", "heroSub": "من أول سكتش لحد ملف الطباعة النهائي، بدوّر على الزاوية اللي محدش شافها — <b>هويات بصرية وحملات سوشيال ميديا وتغليف</b> بالعربي والإنجليزي لبراندات في <b>الإمارات والسعودية والخليج</b>.", "heroCta1": "كلّمني — ابدأ مشروعك ↖", "heroCta2": "شوف الشغل ↓", "heroMeta": "<span><b>7+</b> سنين خبرة في التصميم</span><span><b>50+</b> مشروع تم تسليمه</span><span><b>3</b> سنين في الإمارات</span><span>عربي <b>+</b> إنجليزي</span>", "rcTamamTag": "هوية بصرية · عقارات", "rcTamamT": "TaMaM | تمام", "rcTamamD": "هوية عقارية كاملة بلغتين: لوجو برجين TM، نظام زمردي وذهبي، ورقيات وقوالب سوشيال وموكابس.", "tmTag": "هوية مميزة · عقارات", "tmH": "TaMaM | تمام للعقارات", "tmLead": "هوية بصرية كاملة بلغتين مبنية على الاكتمال والثقة: حرفا T وM على شكل برجين وبوابة، بالزمردي الغامق والذهبي والعاجي — نظام لوجو ودليل هوية وورقيات وقوالب سوشيال وموكابس عقارية.", "tmM1": "نظام لوجو — فاتح / غامق / مونو", "tmM2": "زمردي غامق #0B3D2E · ذهبي #C6A15B · عاجي", "tmM3": "Cinzel + Montserrat · عربي GE Elegant Bold", "tmM4": "ورقيات · سوشيال · لافتات · تغليف", "tmCap0": "استقبال المكتب", "tmCap1": "واجهة مبنى", "tmCap2": "بيلبورد", "tmCap3": "بوكس تسليم المفاتيح", "tmCap4": "فولدر العقارات", "tmCap5": "تطبيق الموبايل", "tmCap6": "براندنج العربية", "tmCap7": "جناح المعرض", "rcTag": "أحدث الشغل — ديسمبر 2026", "rcH": "جديد من الاستوديو", "rcLead": "أحدث الهويات والحملات — مرتبة في الأول عشان تشوف الشغل رايح فين دلوقتي.", "rcFjTag": "سوشيال ميديا · مطعم هندي", "rcFjT": "Food Junction", "rcFjD": "ست تصميمات إنجليزي/هندي جريئة باتجاهات انفجار التوابل والتراث الهندي.", "rcMashTag": "حملة سوشيال · مشويات إماراتية", "rcMashT": "مشوى الدار", "rcMashD": "حملة إماراتية 15 قطعة: بوستات ومنيوهات وتغليف بالرملي والذهبي والبني.", "rcLaffaTag": "حملة سوشيال · برجر وشاورما", "rcLaffaT": "لفة وبرجر", "rcLaffaD": "حملة مرسومة بالأخضر المزرق والكريمي والأحمر، نص إماراتي ومنيو ولوجو واضح في كل تصميم.", "rcMagicTag": "عينات سوشيال · كافيه متنقل", "rcMagicT": "The Magic Blend Café", "rcMagicD": "عينات إعادة إطلاق بتبيع حجوزات الفعاليات مش القهوة بس: منظور قسري ومن فوق وماكرو.", "workTag": "01 — أعمالي", "workH2": "رحلتي الإبداعية<br><span class=\"org\">— 2026</span>", "workLead": "أقوى شغلي وتجاربي الإبداعية — هويات وحملات وتغليف وفيجوالز رئيسية لبراندات في <b>الإمارات والسعودية ومصر</b>، بالعربي والإنجليزي. دوس على أي مشروع عشان يفتح بملء الشاشة.", "workNote": "مزيج من شغل عملاء وحملات إبداعية. الأرشيف الكامل — 56 مشروع منشور — موجود على <a href=\"https://www.behance.net/Ahmed-Mustafa\" target=\"_blank\" rel=\"noopener\">Behance ↖</a>", "filmBadge": "أحدث فيلم", "filmPlay": "شوف الفيلم — بالصوت", "filmTag": "مشروع مميز · فيلم براند", "filmTitle": "Viaggio <span>كافيه وورد</span>", "filmDesc": "أحدث مشاريعي، محكي كفيلم: <b>إعادة تصميم كاملة لهوية</b> كافيه ومحل ورد في <b>الشهامة، أبوظبي</b> — من أول سكتش لحد الشعار النهائي والتغليف وواجهة المحل، بتعليق صوتي إماراتي مليان طاقة.", "filmChip1": "سكتش ← شعار نهائي", "filmChip2": "تغليف", "filmChip3": "واجهة محل", "filmChip4": "فيلم بتعليق صوتي", "svcTag": "02 — خدماتي", "svcH2": "خدماتي <span class=\"org\">الإبداعية</span>", "svcLead": "مصمم واحد مسؤول عن الرحلة كلها — من الفكرة لحد الإنتاج — عشان مفيش حاجة تضيع بين الفكرة والمنتج المطبوع. <b>دوس على أي خدمة</b> عشان تشوف اللي جواها.", "secTag": "03 — القطاعات والبراندات", "secH2": "خبرة مثبتة في<br><span class=\"outline\">قطاعات مختلفة</span>", "secLead": "أكتر من <b>50 مشروع تم تسليمه</b> لبراندات في الإمارات والخليج ومصر — من إعادة بناء هوية مستشفى بالكامل لحملة فينتك متعددة القنوات.", "sector1T": "السلع الاستهلاكية والمنتجات", "sector1D": "تغليف وفيجوالز منتجات بتبيع من على الرف وبتتصور بشكل يخطف العين للسوشيال — Heinz وTropicana وAlmarai وHoHos.", "sector2T": "الأكل والمشروبات", "sector2D": "هويات وأنظمة سوشيال ميديا لمطاعم وكافيهات وبراندات عصير — Frush وBloom Coffee والعبور وبراندات برجر.", "sector3T": "الرعاية الصحية", "sector3D": "إعادة بناء هوية مستشفى LifeCare بالكامل — الهوية واللافتات والمطبوعات وحضور سوشيال بالعربي والإنجليزي.", "sector4T": "الفينتك والسيارات", "sector4D": "إعلانات جريئة لـ Tabby، وفيجوالز سينمائية لـ Audi وToyota وBMW وChevrolet وVolkswagen.", "brandsT": "براندات صممت لها", "result1": "<b>سنين خبرة</b> — تلاتة منهم في الإمارات، بصمم يوميًا لعملاء في أبوظبي ودبي والخليج.", "result2": "<b>مشروع تم تسليمه</b> — هويات وحملات وتغليف وطباعة، من البريف لحد ملف الإنتاج.", "result3": "<b>لغتين للتصميم</b> — العربي والإنجليزي في نظام بصري واحد، وخط عربي مصمم مخصوص مش مجرد مترجم.", "aboutTag": "04 — عني", "aboutH2": "مصمم.<br><span class=\"org\">مهووس بالتفاصيل.</span>", "badgeName": "أحمد مصطفى", "badgeSub": "هوية بالخط العربي · أبوظبي، الإمارات", "aboutP1": "أنا <b>أحمد مصطفى</b>، مصمم جرافيك بيتكلم لغتين ومقيم في <b>أبوظبي</b>، بخبرة <b>7 سنين — 3 منهم في الإمارات</b>. سلّمت <b>أكتر من 50 مشروع</b> في السلع الاستهلاكية والأكل والمشروبات والرعاية الصحية والفينتك، منهم إعادة بناء هوية مستشفى بالكامل وحملة فينتك متعددة القنوات.", "aboutP2": "في <b>Loto للإعلان والطباعة</b> بصمم وبشرف على إنتاج الطباعة داخل الشركة، وباخد البريف من الفكرة لحد الملف النهائي — هويات وحملات وتغليف وسوشيال ميديا للأسواق العربية والإنجليزية، وبشغل لبراندات زي Tabby وBloom Coffee وMG للعود والبخور.", "tl1W": "2023 — الآن", "tl1T": "مصمم جرافيك · Loto للإعلان والطباعة، أبوظبي", "tl1D": "هويات بصرية وحملات وتغليف وسوشيال ميديا وإنتاج طباعة داخلي لعملاء في الأكل والمشروبات والرعاية الصحية والتجزئة في الإمارات والخليج.", "tl2W": "2019 — 2023", "tl2T": "مصمم جرافيك · فريلانس ووكالات، مصر", "tl2D": "هويات كاملة وإعادة بناء براندات بأدلة استخدام وموك أبس، وسوشيال ميديا وطباعة لبراندات محلية — بتركيز على الأكل والسلع الاستهلاكية.", "tl3W": "التعليم", "tl3T": "بكالوريوس تجارة، تجارة خارجية — 2020", "tl3D": "المعهد العالي للعلوم والتكنولوجيا، مصر. تدريب متخصص في الفوتوشوب والدمج، وتصميم الطباعة، والبراندنج والسوشيال ميديا.", "toolAI": "أدوات ذكاء اصطناعي · Midjourney · Firefly", "toolAr": "العربي · لغة أم", "toolEn": "الإنجليزي · احترافي", "cvBtn": "⬇ حمّل سيرتي الذاتية", "contactTag": "06 — تواصل معايا", "contactH2": "يلا نبني<br><span class=\"org\">علامة</span><br><span class=\"outline\">بتتفتكر</span>", "contactSub": "بتوظّف مصمم لفريقك في <b>الإمارات أو السعودية</b>؟ بتبني براند محتاج <b>هوية وحملة</b>؟ ابعتلي على واتساب ويلا نبدأ النهاردة.", "waBtn": "واتساب · <span dir=\"ltr\">+971 50 662 7524</span>", "cvPdf": "⬇ السيرة الذاتية (PDF)", "footerMid": "مصمم جرافيك · هوية بصرية · سوشيال ميديا · طباعة — أبوظبي، الإمارات", "footerCopy": "© 2026 أحمد مصطفى"};
 var PROJECTS_AR=[["Viaggio كافيه وورد", "إعادة تصميم هوية بصرية · كافيه ومحل ورد", "إعادة تصميم كاملة لهوية كافيه ومحل ورد في الشهامة، أبوظبي — من السكتش لحد الشعار النهائي، مع التغليف وواجهة المحل ونظام الألوان والخطوط. شوف فيلم البراند فوق."], ["Frush — انتعاش يتشاف", "هوية بصرية · إعادة براندنج", "إعادة بناء كاملة لبراند عصاير وسموثي — شعار مرسوم يدويًا اتبنى من السكتش لحد الانتعاش، ونظام ألوان وخطوط، وباترن للبراند، وتغليف، وواجهة محل، وحملة سوشيال."], ["مستشفى LifeCare", "هوية بصرية · رعاية صحية", "إعادة بناء هوية مستشفى بالكامل — علامة درع بحرفي L وC اتطبقت على لافتات المبنى والمطبوعات ونظام الباترن والسوشيال بالعربي والإنجليزي."], ["حملة Audi A6", "حملة سوشيال · سيارات", "فيجوالز سينمائية ليلية لعربية Audi A6 — سماء دبي وانعكاسات الأسفلت المبلول وخطوط عربي وإنجليزي."], ["إعلانات Tabby", "حملة فينتك", "أفكار إعلانية لبراند الفينتك Tabby — كلام عربي مرح وشخصيات خليجية وعالم بصري أخضر صريح في كل المقاسات."], ["فيجوالز سيارات رئيسية", "فيجوالز رئيسية · إعلانات خارجية", "فيجوالز سيارات بعناوين عربية، مصممة تكبر من بوست سوشيال لحد لوحة على الطريق السريع."], ["سوشيال ميديا برجر", "سوشيال ميديا · أكل ومشروبات", "نظام سوشيال برجر بيوقف السكرول — لقطات منتج مكدسة وخط ضخم وعالم أحمر وبرتقالي معمول للشهية."], ["زيت زيتونة", "هوية بصرية · تغليف", "هوية كاملة ودليل استخدام لبراند زيت زيتون — شعار عربي وعلامة زيتونة ونظام ألوان وخطوط وليبلات وتغليف هدايا."], ["اليوم الوطني السعودي 95", "حملة · السعودية", "فيجوال اليوم الوطني السعودي — كثبان الصحراء بتقابل سماء الرياض تحت شعار الفخر بالهوية."], ["KV للسيارات", "لوحات إعلانية · خارجي", "فيجوالز خارجية — Land Rover Defender وToyota «امتلك الطريق» وإصدار سعودي 96، معروضة على لوحات حقيقية."], ["Sting Energy", "فيجوال منتج · إعلان خارجي", "فيجوالز منتج مشروب طاقة — ازازة مشحونة بالبرق مكبرة لدراما بحجم مبنى."], ["Heinz كاتشب", "تغليف · بطل المنتج", "فيجوالز بطل منتج لـ Heinz — الازازة واقفة في حقل طماطم وقت الغروب، 150 سنة طماطم في كادر واحد."], ["عربيات BMW", "فيجوال رئيسي · سيارات", "فيجوال رئيسي لتشكيلة BMW على طريق مفتوح في الساعة الذهبية — قوة وحضور وسيطرة على الطريق."], ["حليب المراعي", "تغليف · سلع استهلاكية", "فيجوال منتج للمراعي — دمج رشة حليب بالشوكولاتة مع عنوان بخط عربي."], ["Tropicana", "تغليف · بطل المنتج", "فيجوال بطل منتج لـ Tropicana في عالم برتقالي — قوس شروق وفاكهة طازجه وعلبة مسيطرة على الكادر."], ["برجر McDonald's", "سوشيال ميديا · أكل ومشروبات", "برجر متفكك فوق خط ضخم متكرر — فيجوال سوشيال معمول يوقف الإبهام."], ["Mobil Super", "فيجوال حملة", "فيجوال حملة عناية بالسيارات — زيت Mobil Super وكاوتش وBMW سوداء تحت سماء خليجية مفتوحة."], ["Bloom Coffee", "سوشيال ميديا · كافيه", "سلسلة سوشيال لكافيه — بخار وحبوب قهوة وسطور عربية عن لحظة القهوة، من أول حبة لحد آخر رشفة."], ["قهوة العبور", "هوية بصرية · قهوة", "هوية وحملة لبراند قهوة — علامة بالخط العربي على التغليف واللافتات وأثاث الشارع والعروض."], ["هويتي الشخصية", "شعار بالخط العربي", "هويتي الخاصة — علامة ذهبية بالخط العربي على أسود، مطبقة على المطبوعات والتغليف واللافتات والهدايا."], ["علي قيس للنجارة", "هوية بصرية", "هوية لبراند نجارة إماراتي تأسس سنة 1986 — علامة بعروق الخشب على الشنط واللافتات والمطبوعات."], ["المحارب", "بوستر فيلم", "بوستر فيلم سينمائي — نور نار درامي ودرع وشخصية بطل معمولة بدمج الصور."], ["سوشيال ميديا بيتزا", "سوشيال ميديا · أكل ومشروبات", "حملة سوشيال بيتزا — عوالم زرقاء غامقة وشرائح طايرة وخطوط عريضة جريئة."], ["عقارات السعودية", "سوشيال ميديا · عقارات", "فيجوال عقاري للسوق السعودي — عمارة حديثة وزي وطني وعنوان عربي واثق."], ["منتجات HoHos", "تغليف · سلع استهلاكية", "انفجار منتج شوكولاتة فوق جدار خطوط بنفسجي — طاقة سلع استهلاكية معمولة للفيد."], ["جزيرة AirPods", "فكرة إعلان", "فكرة إعلان خيالية — AirPods طالعة من جزيرة استوائية، فوق خط المية وتحته."], ["قهوة Nescafé", "فيجوال منتج", "عالم منتج على جزيرة عائمة لـ Nescafé — البرطمان وجهة فوق السحاب."], ["ازازة Freeze", "فيجوال منتج", "فيجوال ازازة مثلجة متصور من سطح مركب — انتعاش يتحس."], ["Droos Mix", "شعار · هوية قناة", "شعار ونظام هوية لـ Droos Mix — علامة M هندسية حادة على المطبوعات والشاشات واللافتات."], ["إعلان سيارات", "فيجوال رئيسي · سيارات", "هاتشباك حمراء وقت الغروب في أرض مفتوحة — «مصممة للي يجرؤوا يستكشفوا»."], ["صوص الثوم", "فيجوال منتج", "بطل منتج بتوهج ذهبي — ازازة صوص مضيئة زي الكأس."], ["سوشيال العسل", "سوشيال ميديا · سلع استهلاكية", "برطمانات عسل مكدسة على كتل خشب في وادي أخضر مع عنوان عربي."], ["Kia في المدينة", "فيجوال رئيسي · سيارات", "Kia SUV حمراء قدام سماء مدينة في الساعة الذهبية وكوبري معلق."]];
 var SERVICES_AR=[["الهوية البصرية", "هوية كاملة بتبدأ من الشعار وبتمتد لكل تفصيلة — لغة بصرية واحدة براندك كله بيتكلمها.", ["أنظمة هوية كاملة", "إعادة براندنج", "أدلة استخدام البراند", "لافتات وواجهات محلات", "مطبوعات مكتبية", "تطبيقات البراند"]], ["تصميم الشعارات", "شعار بفكرة واضحة وشخصية قوية — علامة بتعبر عن قلب مشروعك وبتتفتكر.", ["علامات أساسية وثانوية", "سكتشات وأفكار", "نسخ عربي وإنجليزي", "ملفات فيكتور نهائية"]], ["السوشيال ميديا", "بوستات وستوريز وفيجوالز حملات بشخصية واحدة ثابتة — فيد شكله براند، مش ألبوم قصاصات.", ["بوستات وستوريز", "فيجوالز حملات رئيسية", "خطوط عربية", "أنظمة محتوى", "إعلانات إبداعية"]], ["التغليف", "تغليف بيبيع من على الرف وبيتصور بشكل جميل — أكواب وشنط وعلب وليبلات شايلة الهوية لحد إيد العميل.", ["أكواب وشنط", "علب وليبلات", "لقطات بطل المنتج", "أكل ومشروبات وسلع استهلاكية"]], ["تصميم المنيو", "منيوهات بتبيع الطبق قبل أول قضمة — ترتيب واضح، توجيه صور يفتح النفس، وملفات جاهزة للطباعة للمطاعم والكافيهات.", ["منيوهات مطاعم وكافيهات", "منيوهات عربي وإنجليزي", "لوحات منيو وستاندات طاولة", "ملفات جاهزة للطباعة"]], ["الإنتاج والطباعة", "مش بصمم بس — بنتج كمان. خبرة الإنتاج الداخلي معناها ملفات بتطلع صح من أول مرة.", ["لوحات وإعلانات خارجية", "بروشورات ومنيوهات", "مخرجات كبيرة الحجم", "ملفات جاهزة للإنتاج", "إدارة الألوان"]], ["الحملات الإعلانية", "فكرة واحدة قوية بتكبر على كل القنوات — من بوست سوشيال لحد لوحة على الطريق السريع.", ["أفكار حملات", "فيجوال رئيسي للحملة", "تكييف كل المقاسات", "عربي وإنجليزي"]]];
 PROJECTS.forEach(function(p,i){p.tAr=PROJECTS_AR[i][0];p.clAr=PROJECTS_AR[i][1];p.dAr=PROJECTS_AR[i][2]});
@@ -743,5 +765,129 @@ var savedLang="en";try{savedLang=localStorage.getItem("am-lang")||"en"}catch(e){
 applyLang(savedLang);
 </script>
 <script>(function(){var cv=document.querySelector('[data-i18n="cvPdf"]');if(cv)$$('.cvClone').forEach(function(a){a.href=cv.href})})();</script>
+
+<style id="charcoal-gold-redesign">
+/* ===== Ahmed-Mustafa — Charcoal & Gold complete redesign (2026-12-18) ===== */
+:root{--gold:#c6a15b;--gold2:#e3c98f;--gold3:#9a7a3f;--char:#141210;--char2:#1a1714;--ivory:#f3ead9}
+body{background:
+ radial-gradient(1100px 620px at 88% -8%,rgba(198,161,91,.14),transparent 60%),
+ radial-gradient(900px 560px at -10% 32%,rgba(198,161,91,.07),transparent 60%),
+ linear-gradient(180deg,#171410,#141210 38%,#100e0c)}
+::selection{background:var(--gold);color:#171410}
+::-webkit-scrollbar-track{background:#100e0c}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold2),var(--gold3))}
+#progress{background:linear-gradient(90deg,var(--gold3),var(--gold2))}
+#loader{background:radial-gradient(700px 420px at 50% 38%,rgba(198,161,91,.16),transparent 65%),#100e0c}
+#loader .lname em,.logo em{color:var(--gold)}
+/* Nav: floating glass */
+nav{top:.85rem;left:clamp(.6rem,2.5vw,2rem);right:clamp(.6rem,2.5vw,2rem);border:1px solid rgba(198,161,91,.28);border-radius:18px;background:rgba(20,18,16,.78);backdrop-filter:blur(14px);box-shadow:0 18px 44px rgba(0,0,0,.38);padding:.75rem 1.15rem}
+.navlinks a::after{background:linear-gradient(90deg,var(--gold3),var(--gold2))}
+#menu{background:radial-gradient(800px 500px at 50% 30%,rgba(198,161,91,.15),transparent 65%),rgba(16,14,12,.985)}
+#menu a:hover{color:var(--gold2)}
+/* Buttons: no skew, elegant pills + motion on every button */
+.skew,.skew>span,[dir="rtl"] .skew,[dir="rtl"] .skew>span{transform:none}
+a,button{-webkit-tap-highlight-color:transparent}
+.btn,.hire,.quote,.fbtn,.chip,.langToggle button,#burger,#menuClose,.lbBtn,.cbtn,.thumbRow button,.waFloat,.pkgLinks a,.contactBtns a{
+ transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s,background .28s,color .28s,border-color .28s,filter .28s}
+.btn,.hire,.quote{border-radius:999px;position:relative;overflow:hidden}
+.btn::after,.hire::after,.quote::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.34) 50%,transparent 68%);transform:translateX(-130%);transition:transform .65s ease;pointer-events:none}
+.btn:hover::after,.hire:hover::after,.quote:hover::after{transform:translateX(130%)}
+[dir="rtl"] .btn::after,[dir="rtl"] .hire::after,[dir="rtl"] .quote::after{transform:translateX(130%)}
+[dir="rtl"] .btn:hover::after,[dir="rtl"] .hire:hover::after,[dir="rtl"] .quote:hover::after{transform:translateX(-130%)}
+.hire,.btn.solid,.pkg .quote{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,var(--gold3));color:#1b1610;box-shadow:0 14px 34px rgba(198,161,91,.32)}
+.hire:hover,.btn.solid:hover,.pkg .quote:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 20px 44px rgba(198,161,91,.42);background:linear-gradient(135deg,#efdcb2,var(--gold2) 55%,var(--gold))}
+.btn.ghost{border-color:rgba(198,161,91,.55);background:rgba(20,18,16,.5)}
+.btn.ghost:hover{border-color:var(--gold2);color:var(--gold2);transform:translateY(-3px);box-shadow:0 16px 36px rgba(0,0,0,.35)}
+a:active,button:active,.btn:active,.hire:active,.quote:active,.fbtn:active{transform:translateY(1px) scale(.97)!important;transition-duration:.09s}
+.fbtn:hover{transform:translateY(-2px);border-color:var(--gold);color:var(--ivory)}
+.fbtn.on{background:linear-gradient(135deg,var(--gold2),var(--gold3));border-color:transparent;color:#1b1610;box-shadow:0 10px 26px rgba(198,161,91,.3)}
+.langToggle{border-color:rgba(198,161,91,.35);background:rgba(20,18,16,.8)}
+.langToggle button.on{background:linear-gradient(135deg,var(--gold2),var(--gold3));color:#1b1610}
+.langToggle button:hover{color:var(--gold2)}
+#burger{border-radius:12px;border-color:rgba(198,161,91,.4)}
+#burger:hover,#menuClose:hover{transform:rotate(90deg) scale(1.06);border-color:var(--gold);color:var(--gold2)}
+.lbBtn:hover,.cbtn:hover{transform:scale(1.1);border-color:var(--gold);color:var(--gold2)}
+.thumbRow button{border-radius:12px}
+.thumbRow button:hover{transform:translateY(-3px);border-color:var(--gold)}
+.waFloat{box-shadow:0 16px 38px rgba(0,0,0,.45)}
+.waFloat:hover{transform:translateY(-4px) scale(1.06)}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* Hero: gold arch motif */
+.hero{padding-top:9.5rem}
+.hero::before{content:"";position:absolute;z-index:1;top:-22%;right:-8%;width:min(880px,92vw);aspect-ratio:1;border-radius:50%;
+ background:repeating-radial-gradient(circle at 50% 50%,transparent 0 86px,rgba(198,161,91,.30) 86px 87.5px,transparent 87.5px 128px);
+ -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 92%);mask-image:linear-gradient(180deg,#000 55%,transparent 92%);opacity:.75;pointer-events:none}
+[dir="rtl"] .hero::before{right:auto;left:-8%}
+.heroBg img{filter:saturate(.72) sepia(.28) contrast(1.04) brightness(.82)}
+.heroBg::after{background:linear-gradient(90deg,rgba(20,18,16,.97) 6%,rgba(20,18,16,.82) 42%,rgba(20,18,16,.28) 74%,rgba(20,18,16,.45)),linear-gradient(0deg,var(--bg) 1%,transparent 32%),linear-gradient(180deg,rgba(20,18,16,.8),transparent 26%)}
+[dir="rtl"] .heroBg::after{background:linear-gradient(270deg,rgba(20,18,16,.97) 6%,rgba(20,18,16,.82) 42%,rgba(20,18,16,.28) 74%,rgba(20,18,16,.45)),linear-gradient(0deg,var(--bg) 1%,transparent 32%),linear-gradient(180deg,rgba(20,18,16,.8),transparent 26%)}
+.heroEyebrow{color:var(--gold2)}
+.heroEyebrow::before{content:"";display:inline-block;width:44px;height:1px;background:var(--gold);vertical-align:middle;margin-inline-end:.8rem}
+.hero h1{font-weight:800;letter-spacing:-.015em}
+.hero h1 .org,h2.big .org{color:var(--gold)}
+.heroMeta b{color:var(--gold2)}
+.avail{border-color:rgba(198,161,91,.4)}
+/* Marquee: gold band, straight */
+.marquee{background:linear-gradient(90deg,var(--gold3),var(--gold),var(--gold2),var(--gold));color:#1b1610;transform:none;border-block:1px solid rgba(227,201,143,.5)}
+.marquee.rev{background:#1e1a16;color:var(--gold2);transform:none;border-block:1px solid rgba(198,161,91,.3)}
+/* Sections */
+section{max-width:1460px}
+.secTag{color:var(--gold2)}
+.secTag::before{content:"";display:inline-block;width:38px;height:1px;background:var(--gold);vertical-align:middle;margin-inline-end:.7rem}
+h2.big{font-weight:800;letter-spacing:-.01em}
+h2.big .outline{-webkit-text-stroke:2px rgba(227,201,143,.85)}
+.lead{color:#c9bda4}
+/* Cards */
+.card,.rcard{border-radius:20px;border:1px solid rgba(198,161,91,.18);box-shadow:0 18px 44px rgba(0,0,0,.32);transition:transform .45s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .45s}
+.card:hover,.rcard:hover{transform:translateY(-7px);border-color:rgba(198,161,91,.65);box-shadow:0 30px 64px rgba(0,0,0,.45)}
+.card .open{background:linear-gradient(135deg,var(--gold2),var(--gold3));color:#1b1610}
+.card .cat,.rcard .rtag{color:var(--gold2)}
+.caseMain,.filmFrame{border-radius:22px;border:1px solid rgba(198,161,91,.3);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.caseMain .flag,.filmBadge{background:linear-gradient(135deg,var(--gold2),var(--gold3));color:#1b1610;transform:none;border-radius:999px}
+.filmPlay .disc{background:linear-gradient(135deg,var(--gold2),var(--gold3));color:#1b1610;box-shadow:0 16px 40px rgba(198,161,91,.45)}
+.chip{border-color:rgba(198,161,91,.3)}
+.chip.hot{border-color:var(--gold);color:var(--gold2)}
+/* Services / sectors / results */
+.srow::before{background:linear-gradient(90deg,rgba(198,161,91,.92),rgba(154,122,63,.92))}
+.srow:hover h3,.srow.open h3{color:#1b1610}
+.srow:hover .sdesc,.srow.open .sdesc{color:#2b2114}
+.srow h3 .no{color:var(--gold)}
+.sbody{background:rgba(198,161,91,.08)}
+.sbody li{border-color:rgba(198,161,91,.5);color:var(--gold2)}
+.sector,.result,.brands{border-radius:20px;border:1px solid rgba(198,161,91,.2);background:linear-gradient(165deg,#211c16,#171410)}
+.sector:hover{border-color:rgba(198,161,91,.65)}
+.sector .no{-webkit-text-stroke:1.5px rgba(198,161,91,.9)}
+.brands h3{color:var(--gold2)}
+.brandNames span:hover{color:var(--gold2)}
+.result b{color:var(--gold2)}
+/* TaMaM keeps emerald identity, gold frame */
+.tamam{border:1px solid rgba(198,161,91,.55);border-radius:26px;box-shadow:0 34px 80px rgba(0,0,0,.45)}
+/* Packages */
+.pkg{border-radius:22px;border:1px solid rgba(198,161,91,.22);background:linear-gradient(180deg,#211c16,#171410);box-shadow:0 18px 44px rgba(0,0,0,.3)}
+.pkg:hover{transform:translateY(-8px);border-color:rgba(198,161,91,.7)}
+.pkg.hot{border-color:var(--gold);background:linear-gradient(180deg,rgba(198,161,91,.2),#1a1714 58%)}
+.pkg .ptag{color:var(--gold2)}
+.pkg ul li::before{color:var(--gold)}
+/* Testimonials (sample placeholders) */
+.testiGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem}
+.testi{border:1px solid rgba(198,161,91,.25);border-radius:22px;padding:2rem 1.7rem;background:linear-gradient(165deg,#211c16,#15120f);box-shadow:0 18px 44px rgba(0,0,0,.3);transition:transform .4s cubic-bezier(.22,1,.36,1),border-color .35s}
+.testi:hover{transform:translateY(-7px);border-color:rgba(198,161,91,.65)}
+.testi .stars{color:var(--gold2);letter-spacing:.35em;font-size:.95rem}
+.testi blockquote{margin-top:1rem;color:#e7dcc4;line-height:1.9;font-size:1.02rem}
+.testi .who{margin-top:1.3rem;padding-top:1.1rem;border-top:1px solid rgba(198,161,91,.22);display:flex;align-items:center;gap:.85rem}
+.testi .ava{width:46px;height:46px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;color:#1b1610;background:linear-gradient(135deg,var(--gold2),var(--gold3))}
+.testi .who b{display:block;color:var(--ivory)}
+.testi .who span{color:var(--muted);font-size:.86rem}
+.testi .sampleTag{display:inline-block;margin-top:1rem;font-size:.68rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);border:1px dashed rgba(198,161,91,.55);border-radius:999px;padding:.32rem .8rem}
+@media(max-width:920px){.testiGrid{grid-template-columns:1fr}}
+/* About / contact / footer */
+.portrait{border-radius:24px;border:1px solid rgba(198,161,91,.35);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.contact{background:radial-gradient(900px 520px at 50% 0%,rgba(198,161,91,.16),transparent 65%)}
+footer{border-top:1px solid rgba(198,161,91,.25)}
+.flogo em{color:var(--gold)}
+@media(max-width:640px){nav{top:.55rem;border-radius:15px}.hero{padding-top:7.8rem}.hero::before{top:-14%;right:-46%}[dir="rtl"] .hero::before{right:auto;left:-46%}}
+</style>
+
 </body>
 </html>
